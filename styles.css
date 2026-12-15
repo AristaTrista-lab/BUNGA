@@ -1,0 +1,507 @@
+
+/* ===== DASAR APLIKASI ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #eef4ff;
+  color: #183153;
+  line-height: 1.6;
+}
+
+.header {
+  background: linear-gradient(135deg, #1257a5, #3989e8);
+  color: white;
+  text-align: center;
+  padding: 38px 18px;
+  border-radius: 0 0 28px 28px;
+  box-shadow: 0 6px 20px #174b8b30;
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.container {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+  padding: 20px 16px;
+}
+
+/* ===== JUDUL ===== */
+h2 {
+  font-size: 23px;
+  margin: 12px 0 18px;
+  color: #183b68;
+}
+
+h3 {
+  color: #1765b1;
+  margin-top: 0;
+}
+
+/* ===== DASHBOARD ===== */
+.dashboard {
+  margin-bottom: 25px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 23px 18px;
+  border-radius: 20px;
+  box-shadow: 0 5px 18px #173f7010;
+  border: 1px solid #e5edfa;
+}
+
+.dashboard-card p {
+  color: #718096;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.dashboard-card h3 {
+  font-size: 25px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ===== PANEL ===== */
+.panel {
+  background: white;
+  padding: 23px 20px;
+  margin: 20px 0;
+  border-radius: 22px;
+  box-shadow: 0 6px 22px #173f7010;
+  border: 1px solid #e5edfa;
+}
+
+/* ===== INPUT ===== */
+input {
+  width: 100%;
+  padding: 15px;
+  margin: 8px 0 18px;
+  border: 1px solid #d6dfeb;
+  border-radius: 13px;
+  background: #f9fbff;
+  font-size: 16px;
+  color: #183153;
+  outline: none;
+}
+
+input:focus {
+  border-color: #287bc8;
+  box-shadow: 0 0 0 3px #287bc820;
+}
+
+label {
+  font-weight: bold;
+  color: #294667;
+}
+
+/* ===== TOMBOL ===== */
+button {
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  font-size: 15px;
+  border-radius: 13px;
+  padding: 13px 18px;
+  transition: 0.2s;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #1768b5, #398be0);
+  color: white;
+  width: 100%;
+  padding: 16px;
+  box-shadow: 0 4px 12px #1768b530;
+}
+
+.btn-secondary {
+  background: #e4f0ff;
+  color: #1762a9;
+  width: 100%;
+  padding: 15px;
+}
+
+/* ===== KARTU BARANG ===== */
+.item-barang {
+  background: #fbfdff;
+  border: 1px solid #e0e9f5;
+  border-radius: 18px;
+  padding: 20px;
+  margin-top: 15px;
+  box-shadow: 0 4px 12px #173f7008;
+}
+
+.item-barang h3 {
+  font-size: 22px;
+  text-transform: capitalize;
+  margin-bottom: 10px;
+}
+
+.item-barang p {
+  margin: 7px 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* ===== STATUS STOK ===== */
+.status-stok {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 5px 0 12px;
+}
+
+.status-normal {
+  background: #ddf6e8;
+  color: #16834a;
+}
+
+.status-menipis {
+  background: #fff1d5;
+  color: #a66a00;
+}
+
+.status-habis {
+  background: #ffe2e2;
+  color: #c52b2b;
+}
+
+/* ===== TOMBOL STOK ===== */
+.tombol-stok {
+  background: #1768b5;
+  color: white;
+  margin: 5px 3px 5px 0;
+}
+
+.tombol-stok.keluar {
+  background: #e9a12c;
+  color: white;
+}
+
+.tombol-stok.edit {
+  background: #e4f0ff;
+  color: #1762a9;
+}
+
+.tombol-stok.hapus {
+  background: #ffe5e5;
+  color: #c42e35;
+}
+
+/* ===== PERINGATAN ===== */
+#peringatanStok {
+  margin: 15px 0;
+}
+
+.peringatan-item {
+  background: #fff4dc;
+  color: #936000;
+  padding: 13px;
+  border-radius: 12px;
+  margin: 8px 0;
+}
+
+/* ===== LAPORAN ===== */
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.report-card {
+  background: #edf5ff;
+  border-radius: 16px;
+  padding: 17px;
+}
+
+.report-card p {
+  color: #718096;
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+.report-card h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ===== RIWAYAT ===== */
+.riwayat-item {
+  padding: 14px 10px;
+  border-bottom: 1px solid #e5eaf1;
+  font-weight: 600;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  color: #8493a8;
+  padding: 25px 10px;
+  font-weight: bold;
+}
+
+/* ===== TAMPILAN HP ===== */
+@media (max-width: 480px) {
+  .header {
+    padding: 30px 12px;
+  }
+
+  .logo {
+    font-size: 29px;
+  }
+
+  .container {
+    padding: 16px 12px;
+  }
+
+  .panel {
+    padding: 20px 16px;
+  }
+
+  .dashboard-card {
+    padding: 19px 15px;
+  }
+
+  .dashboard-card h3 {
+    font-size: 22px;
+  }
+
+  .item-barang {
+    padding: 16px;
+  }
+
+  .tombol-stok {
+    padding: 11px 13px;
+    font-size: 14px;
+  }
+}
+
+/* ===== NAVIGASI BAWAH ===== */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: white;
+  padding: 10px 5px;
+  box-shadow: 0 -4px 18px #173f7020;
+  border-radius: 18px 18px 0 0;
+  z-index: 999;
+}
+
+.bottom-nav button {
+  background: transparent;
+  color: #1768b5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-size: 21px;
+  padding: 5px 12px;
+}
+
+.bottom-nav span {
+  font-size: 11px;
+  font-weight: bold;
+}
+
+body {
+  padding-bottom: 85px;
+}
+
+/* ===== DESAIN KARTU BARANG MODERN ===== */
+
+.item-barang {
+  background: linear-gradient(145deg, #ffffff, #f3f8ff);
+  border: 1px solid #dce9fa;
+  border-radius: 22px;
+  padding: 22px;
+  margin: 16px 0;
+  box-shadow: 0 7px 20px rgba(25, 91, 160, 0.10);
+  transition: 0.2s;
+}
+
+.item-barang h3 {
+  color: #145da5;
+  font-size: 21px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.item-barang p {
+  color: #526780;
+  font-size: 14px;
+  margin: 9px 0;
+}
+
+.item-barang .status-stok {
+  margin-top: 12px;
+}
+
+.item-barang button {
+  margin-top: 12px;
+}
+
+/* ===== MENU AKTIF ===== */
+.bottom-nav button.active {
+  background: #e5f1ff;
+  color: #0d559c;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px #1768b520;
+}
+
+.bottom-nav button.active span {
+  color: #0d559c;
+}
+
+/* ===== DASHBOARD LEBIH MENARIK ===== */
+.dashboard-card {
+  border: 1px solid #dcecff;
+  background: linear-gradient(145deg, #ffffff, #eaf4ff);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card span {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 14px;
+  color: #55718f;
+}
+
+.dashboard-card h2 {
+  font-size: 30px;
+  color: #1768b5;
+  font-weight: 800;
+}
+
+.dashboard-card:active {
+  transform: scale(0.97);
+}
+
+/* ===== INPUT FORM LEBIH MODERN ===== */
+.panel input {
+  border: 2px solid #dce9f8;
+  border-radius: 16px;
+  background: #f8fbff;
+  padding: 16px;
+  transition: 0.2s ease;
+}
+
+.panel input:focus {
+  outline: none;
+  border-color: #2685d8;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px #dceeff;
+}
+
+#formBarang button {
+  border-radius: 16px;
+  font-weight: 800;
+  box-shadow: 0 4px 10px #1768b526;
+}
+
+/* ===== TOMBOL SIMPAN LEBIH MENARIK ===== */
+#formBarang button {
+  background: linear-gradient(135deg, #1768b5, #3999e8);
+  color: white;
+  border: none;
+  padding: 17px;
+  font-size: 17px;
+  border-radius: 16px;
+  font-weight: 800;
+  box-shadow: 0 6px 14px #1768b540;
+  transition: 0.2s ease;
+}
+
+#formBarang button:active {
+  transform: scale(0.96);
+  box-shadow: 0 2px 6px #1768b540;
+}
+
+/* ===== KARTU DAFTAR BARANG ===== */
+.item-barang {
+  border: 1px solid #dce9f8;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #ffffff, #f2f8ff);
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 16px #173f6610;
+}
+
+.item-barang h3 {
+  color: #1768b5;
+  font-size: 23px;
+  margin-bottom: 16px;
+}
+
+.item-barang p {
+  line-height: 1.8;
+}
+
+/* ===== RIWAYAT PERSEDIAAN ===== */
+.riwayat-item {
+  border-left: 5px solid #2685d8;
+  background: linear-gradient(120deg, #ffffff, #f0f7ff);
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px #173f6610;
+}
+
+.riwayat-item strong {
+  color: #1768b5;
+}
+
+/* ===== KARTU LAPORAN KEUANGAN ===== */
+.report-card {
+  border: 1px solid #dcecff;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffffff, #eaf4ff);
+  padding: 20px;
+  box-shadow: 0 5px 14px #173f6610;
+}
+
+.report-card h3 {
+  color: #1768b5;
+  font-size: 24px;
+}
+
+/* ===== BACKUP DAN RESTORE ===== */
+.panel button[onclick="backupData()"],
+.panel button[onclick="restoreData()"] {
+  border-radius: 15px;
+  font-weight: 800;
+  transition: 0.2s ease;
+  box-shadow: 0 4px 10px #1768b51a;
+}
+
+.panel button[onclick="backupData()"]:active,
+.panel button[onclick="restoreData()"]:active {
+  transform: scale(0.97);
+}
+

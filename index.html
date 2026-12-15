@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUNGA - Persediaan Warung</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">🌸 BUNGA</div>
+    <p>Aplikasi Manajemen Persediaan Warung</p>
+</header>
+
+<main class="container">
+
+    <section class="dashboard">
+        <h2>Dashboard</h2>
+
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+            <span>📦 Jenis Barang</span>
+                <h2 id="jumlahJenis">0</h2>
+            </div>
+
+            <div class="dashboard-card">
+              <span>🏪 Total Stok</span>
+                <h2 id="jumlahStok">0</h2>
+            </div>
+
+            <div class="dashboard-card">
+             <span>💰 Total Modal</span>
+                <h2 id="totalModal">Rp0</h2>
+            </div>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Tambah Barang</h2>
+
+        <form id="formBarang">
+            <label>Nama Barang</label>
+            <input type="text" id="namaBarang" placeholder="Contoh: Teh Botol" required>
+
+            <label>Harga Beli</label>
+            <input type="number" id="hargaBeli" min="0" placeholder="Contoh: 3000" required>
+
+            <label>Harga Jual</label>
+            <input type="number" id="hargaJual" min="0" placeholder="Contoh: 5000" required>
+
+            <label>Jumlah Stok</label>
+            <input type="number" id="stok" min="0" placeholder="Contoh: 10" required>
+
+            <button type="submit" class="btn-primary">+ Simpan Barang</button>
+        </form>
+    </section>
+
+    <section class="panel">
+        <h2>Daftar Barang</h2>
+
+        <input
+            type="text"
+            id="cariBarang"
+            placeholder="Cari nama barang..."
+        >
+
+        <div id="peringatanStok"></div>
+        <div id="daftarBarang"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Riwayat Persediaan</h2>
+        <div id="riwayatStok"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Laporan Keuangan</h2>
+
+        <div class="report-grid">
+            <div class="report-card">
+                <span>Total Modal Stok</span>
+                <h3 id="laporanModal">Rp0</h3>
+            </div>
+
+            <div class="report-card">
+                <span>Estimasi Keuntungan Stok</span>
+                <h3 id="laporanUntung">Rp0</h3>
+            </div>
+
+            <div class="report-card">
+                <span>Total Barang Masuk</span>
+                <h3 id="laporanMasuk">0</h3>
+            </div>
+
+            <div class="report-card">
+                <span>Total Barang Keluar</span>
+                <h3 id="laporanKeluar">0</h3>
+            </div>
+        </div>
+
+        <button onclick="exportLaporan()" class="btn-primary">
+            Export Laporan CSV
+        </button>
+    </section>
+
+    <section class="panel">
+        <h2>Backup dan Restore</h2>
+
+        <button onclick="backupData()" class="btn-secondary">
+            Backup Data
+        </button>
+
+        <label>Pilih File Backup</label>
+        <input type="file" id="fileRestore" accept=".json">
+
+        <button onclick="restoreData()" class="btn-secondary">
+            Pulihkan Data
+        </button>
+    </section>
+
+</main>
+
+<footer>
+    <p>BUNGA © 2026</p>
+    <small>Mengelola persediaan warung dengan mudah.</small>
+</footer>
+
+<script src="script.js"></script>
+
+<nav class="bottom-nav">
+  <button id="nav-home" onclick="document.querySelector('.dashboard').scrollIntoView({behavior:'smooth'})">
+    🏠<span>Home</span>
+  </button>
+
+  <button id="nav-tambah" onclick="document.getElementById('formBarang').scrollIntoView({behavior:'smooth'})">
+    ➕<span>Tambah</span>
+  </button>
+
+  <button id="nav-barang" onclick="document.getElementById('daftarBarang').scrollIntoView({behavior:'smooth'})">
+    📦<span>Barang</span>
+  </button>
+
+  <button id="nav-riwayat" onclick="document.getElementById('riwayatStok').scrollIntoView({behavior:'smooth'})">
+    📋<span>Riwayat</span>
+  </button>
+</nav>
+
+</body>
+</html>
