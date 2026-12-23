@@ -1,0 +1,11 @@
+{
+  "name": "BUNGA - Persediaan Warung",
+  "short_name": "BUNGA",
+  "description": "Aplikasi Manajemen Persediaan Warung",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#edf3ff",
+  "theme_color": "#287ac5"
+}
